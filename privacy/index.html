@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade – Climb</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.7; }
+    .container { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+    a.back { display: inline-block; color: #6c8fff; text-decoration: none; margin-bottom: 32px; font-size: 14px; }
+    a.back:hover { text-decoration: underline; }
+    h1 { font-size: 2rem; font-weight: 800; color: #fff; margin-bottom: 8px; }
+    .updated { color: #888; font-size: 14px; margin-bottom: 40px; }
+    h2 { font-size: 1.15rem; font-weight: 700; color: #fff; margin: 36px 0 12px; }
+    h3 { font-size: 1rem; font-weight: 600; color: #ccc; margin: 20px 0 8px; }
+    p { color: #bbb; margin-bottom: 12px; }
+    ul { color: #bbb; padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+    th { background: #1a1a1a; color: #fff; padding: 10px 12px; text-align: left; border: 1px solid #2a2a2a; }
+    td { padding: 10px 12px; border: 1px solid #2a2a2a; color: #bbb; vertical-align: top; }
+    tr:nth-child(even) td { background: #141414; }
+    hr { border: none; border-top: 1px solid #222; margin: 40px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back" href="/">← Voltar</a>
+    <h1>Política de Privacidade</h1>
+    <p class="updated">Última atualização: 02 de maio de 2026</p>
+
+    <p>Esta Política de Privacidade descreve como o aplicativo <strong>Climb – Grow Together</strong> ("Climb", "nós", "nosso") coleta, usa, armazena e protege as informações dos usuários, em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</strong>.</p>
+    <p>Ao criar uma conta, você declara ter lido e aceito esta Política.</p>
+
+    <hr />
+
+    <h2>1. Dados que coletamos</h2>
+
+    <h3>1.1 Dados de cadastro</h3>
+    <ul>
+      <li>Nome de usuário</li>
+      <li>Endereço de e-mail</li>
+      <li>Senha (armazenada em formato criptografado — hash bcrypt; nunca em texto puro)</li>
+      <li>Fuso horário (fornecido pelo dispositivo ou selecionado pelo usuário)</li>
+      <li>Foto de perfil (opcional; armazenada na plataforma Cloudinary)</li>
+    </ul>
+
+    <h3>1.2 Dados de atividade</h3>
+    <ul>
+      <li>Histórico de atividades concluídas (datas, pontos, sequências/streaks)</li>
+      <li>Atividades selecionadas pelo usuário para acompanhamento</li>
+      <li>Informações de assinatura (plano ativo, status, histórico de pagamentos — processados pelo RevenueCat)</li>
+    </ul>
+
+    <h3>1.3 Dados de localização</h3>
+    <p>Apenas o <strong>nome da cidade</strong>, usado exclusivamente para incluir o usuário na caravana da sua cidade. <strong>Coordenadas GPS não são armazenadas.</strong> A localização é usada pontualmente para identificar a cidade e descartada em seguida.</p>
+
+    <h3>1.4 Dados de dispositivo e notificações</h3>
+    <ul>
+      <li>Token de notificação push (para envio de alertas via Expo Push Service → FCM/APNs)</li>
+      <li>Sistema operacional e plataforma (iOS / Android)</li>
+    </ul>
+
+    <h3>1.5 Autenticação via redes sociais (OAuth)</h3>
+    <p>Caso você escolha entrar com <strong>Google</strong> ou <strong>Apple</strong>, recebemos apenas o token de identidade emitido por eles. Não temos acesso à sua senha nessas plataformas.</p>
+
+    <hr />
+
+    <h2>2. Como usamos seus dados</h2>
+    <table>
+      <thead><tr><th>Finalidade</th><th>Base legal (LGPD)</th></tr></thead>
+      <tbody>
+        <tr><td>Criar e gerenciar sua conta</td><td>Execução de contrato (Art. 7º, V)</td></tr>
+        <tr><td>Calcular pontos, streaks e rankings</td><td>Execução de contrato</td></tr>
+        <tr><td>Enviar notificações push</td><td>Consentimento (Art. 7º, I)</td></tr>
+        <tr><td>Exibir sua cidade na caravana</td><td>Execução de contrato</td></tr>
+        <tr><td>Processar assinaturas e pagamentos</td><td>Execução de contrato</td></tr>
+        <tr><td>Monitorar erros e estabilidade do app</td><td>Interesse legítimo (Art. 7º, IX)</td></tr>
+        <tr><td>Cumprir obrigações legais</td><td>Cumprimento de obrigação legal (Art. 7º, II)</td></tr>
+      </tbody>
+    </table>
+
+    <hr />
+
+    <h2>3. Compartilhamento de dados</h2>
+    <p>Seus dados são compartilhados <strong>somente</strong> com os prestadores de serviço necessários para o funcionamento do app:</p>
+    <table>
+      <thead><tr><th>Parceiro</th><th>Finalidade</th><th>Dados compartilhados</th></tr></thead>
+      <tbody>
+        <tr><td>Cloudinary</td><td>Armazenamento de fotos de perfil</td><td>Imagem de perfil</td></tr>
+        <tr><td>RevenueCat</td><td>Gestão de assinaturas</td><td>ID do usuário, status da assinatura</td></tr>
+        <tr><td>Expo / Expo Push Service</td><td>Envio de notificações push</td><td>Token de notificação</td></tr>
+        <tr><td>Google (Firebase/FCM)</td><td>Notificações push Android + OAuth</td><td>Token FCM, token de identidade OAuth</td></tr>
+        <tr><td>Apple (APNs)</td><td>Notificações push iOS + OAuth</td><td>Token APNs, token de identidade OAuth</td></tr>
+        <tr><td>Railway</td><td>Hospedagem do servidor</td><td>Dados processados na infraestrutura</td></tr>
+        <tr><td>Sentry</td><td>Monitoramento de erros</td><td>Logs de erro anônimos, ID do usuário</td></tr>
+      </tbody>
+    </table>
+    <p>Não vendemos, alugamos nem compartilhamos seus dados com terceiros para fins publicitários.</p>
+
+    <hr />
+
+    <h2>4. Retenção de dados</h2>
+    <table>
+      <thead><tr><th>Tipo de dado</th><th>Prazo de retenção</th></tr></thead>
+      <tbody>
+        <tr><td>Dados da conta e atividades</td><td>Enquanto a conta estiver ativa</td></tr>
+        <tr><td>Tokens de sessão</td><td>7 dias (renovados automaticamente)</td></tr>
+        <tr><td>Tokens de notificação</td><td>Enquanto a conta estiver ativa</td></tr>
+        <tr><td>Logs de erro (Sentry)</td><td>90 dias</td></tr>
+        <tr><td>Dados após exclusão da conta</td><td>Removidos imediatamente</td></tr>
+      </tbody>
+    </table>
+
+    <hr />
+
+    <h2>5. Seus direitos (Art. 18 da LGPD)</h2>
+    <ul>
+      <li><strong>Acesso:</strong> solicitar confirmação de que tratamos seus dados e obter uma cópia</li>
+      <li><strong>Correção:</strong> corrigir dados incompletos, inexatos ou desatualizados</li>
+      <li><strong>Exclusão:</strong> apagar seus dados — disponível no app em <em>Configurações → Editar Perfil → Excluir conta</em></li>
+      <li><strong>Portabilidade:</strong> solicitar seus dados em formato estruturado</li>
+      <li><strong>Revogação de consentimento:</strong> revogar o consentimento para notificações push nas configurações do dispositivo</li>
+      <li><strong>Informação sobre compartilhamento:</strong> saber com quais terceiros seus dados são compartilhados (seção 3)</li>
+    </ul>
+    <p>Para exercer qualquer direito, entre em contato: <strong>privacidade@weareclimbapp.com</strong></p>
+
+    <hr />
+
+    <h2>6. Segurança</h2>
+    <ul>
+      <li>Senhas armazenadas com hash bcrypt</li>
+      <li>Comunicação via HTTPS (TLS)</li>
+      <li>Tokens JWT com expiração curta (15 minutos) e refresh tokens rotativos</li>
+      <li>Cabeçalhos de segurança HTTP (HSTS, X-Content-Type-Options, X-Frame-Options)</li>
+      <li>Rate limiting em endpoints sensíveis</li>
+      <li>Backups automáticos do banco de dados</li>
+    </ul>
+
+    <hr />
+
+    <h2>7. Menores de idade</h2>
+    <p>O Climb não é direcionado a menores de 13 anos. Se você acredita que uma criança forneceu dados ao app, entre em contato para que possamos removê-los.</p>
+
+    <hr />
+
+    <h2>8. Alterações a esta Política</h2>
+    <p>Podemos atualizar esta Política periodicamente. Alterações relevantes serão comunicadas via notificação no app ou por e-mail.</p>
+
+    <hr />
+
+    <h2>9. Contato</h2>
+    <p><strong>Climb – Grow Together</strong><br />
+    E-mail: privacidade@weareclimbapp.com<br />
+    Site: weareclimbapp.com</p>
+  </div>
+</body>
+</html>

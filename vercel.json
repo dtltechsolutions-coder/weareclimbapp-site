@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/invite/:code", "destination": "https://api.weareclimbapp.com/invite/:code" },
+    { "source": "/.well-known/apple-app-site-association", "destination": "https://api.weareclimbapp.com/.well-known/apple-app-site-association" },
+    { "source": "/apple-app-site-association", "destination": "https://api.weareclimbapp.com/apple-app-site-association" },
+    { "source": "/.well-known/assetlinks.json", "destination": "https://api.weareclimbapp.com/.well-known/assetlinks.json" }
+  ]
+}
